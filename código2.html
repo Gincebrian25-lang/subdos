@@ -1,0 +1,37 @@
+import java.util.Scanner;
+import java.util.*;
+public class Clasee2 {
+
+    public static void main(String[] args) {
+
+        int n1;
+        int n2;
+        int suma;
+
+        double raizCuadrado;
+        double cubo;
+
+        Scanner teclado = new Scanner(System.in);
+
+        System.out.println("Programa que suma 2 números y los eleva");
+
+        System.out.println("Escribe el primer numero a sumar:");
+        n1 = teclado.nextInt();
+
+        System.out.println("Escribe el segundo numero a sumar:");
+        n2 = teclado.nextInt();
+
+        
+        suma = n1 + n2;
+
+        System.out.println("El resultado de la suma es " + suma);
+
+        
+        raizCuadrado = Math.sqrt(suma);
+        System.out.println("La raíz cuadrada de la suma es " + raizCuadrado);
+
+        
+        cubo = Math.pow(suma, 3);
+        System.out.println("La suma al cubo es " + cubo);
+    }
+}

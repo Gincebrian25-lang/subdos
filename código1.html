@@ -5,4 +5,33 @@ public class Promedio1 {
 
         Scanner teclado = new Scanner(System.in);
         
+        double mate;
+        double esp;
+        double quim;
+        double fis;
+        double lit;
         
+        System.out.println("Calificacion de Matematicas:");
+        mate = teclado.nextDouble();
+
+        System.out.println("Calificacion de Español:");
+        esp = teclado.nextDouble();
+
+        System.out.println("Calificacion de Química:");
+        quim = teclado.nextDouble();
+
+        System.out.println("Calificacion de Física:");
+        fis = teclado.nextDouble();
+
+        System.out.println("Calificacion de Literatura:");
+        lit = teclado.nextDouble();
+
+        
+        double promedio = (mate + esp + quim + fis + lit) / 5;
+
+        
+        System.out.println("El promedio general es: " + promedio);
+        
+         System.out.println("Programa realizado por: Cebrian Gallegos Geraldine Alejandra");
+    }
+}
